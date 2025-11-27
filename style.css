@@ -1,0 +1,76 @@
+/* General Body Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #c50623;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 40px;
+}
+
+/* Section Headings */
+h2 {
+    color: #e34211;
+    border-bottom: 2px solid #390474;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+/* Remove bullets */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Menu Items */
+li {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+/* Food Item Titles */
+strong {
+    font-size: 20px;
+    color: #c0392b;
+}
+
+/* Descriptions */
+p {
+    margin: 5px 0 15px 0;
+    line-height: 1.6;
+}
+
+/* Images */
+img {
+    width: 100px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* Button Link */
+a {
+    display: inline-block;
+    margin-top: 30px;
+    color: white;
+    background-color: #c0392b;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: #8a291d;
+}
